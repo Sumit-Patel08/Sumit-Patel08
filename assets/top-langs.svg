@@ -9,11 +9,11 @@
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
-            fill: #70a5fd;
+            fill: #58a6ff;
             animation: fadeInAnimation 0.8s ease-in-out forwards;
           }
           
-    .lang-name { font: 400 11px 'Inter', Ubuntu, Sans-Serif; fill: #38bdae }
+    .lang-name { font: 400 11px 'Inter', Ubuntu, Sans-Serif; fill: #e6edf3 }
   
 
           
@@ -29,7 +29,7 @@
           height="99%"
           stroke="#E4E2E2"
           width="349"
-          fill="#1a1b27"
+          fill="#0d1117"
           stroke-opacity="0"
         />
 

@@ -11,16 +11,19 @@
 <div align="center">
 
 <a href="https://github.com/Sumit-Patel08">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2C5364,100:1E90FF&height=220&section=header&text=Sumit%20Patel&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20AI%20Enthusiast%20%E2%80%A2%20Problem%20Solver&descAlignY=58&descSize=18" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=220&section=header&text=Sumit%20Patel&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20AI%20Enthusiast%20%E2%80%A2%20Problem%20Solver&descAlignY=58&descSize=18" width="100%"/>
 </a>
 
-<br/>
+</div>
 
+<!-- ===================== PORTFOLIO BANNER ===================== -->
+<div align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900" alt="line"/>
+
+[![Sumit Patel Portfolio Website](assets/portfolio.jpg)](https://sumit-portfolio-navy.vercel.app/)
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=1E90FF&center=true&vCenter=true&width=850&lines=Building+real-world+projects+%F0%9F%9A%80;Full+Stack+Developer+%7C+AI+Enthusiast;Turning+ideas+into+deployed+products+%F0%9F%92%BB;React+%7C+Node.js+%7C+Python+%7C+TypeScript;Build.+Learn.+Improve.+Repeat.+%E2%9A%A1" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=850&lines=Building+real-world+projects+%F0%9F%9A%80;Full+Stack+Developer+%7C+AI+Enthusiast;Turning+ideas+into+deployed+products+%F0%9F%92%BB;React+%7C+Node.js+%7C+Python+%7C+TypeScript;Build.+Learn.+Improve.+Repeat.+%E2%9A%A1" alt="Typing SVG" />
 </a>
-
-<br/>
 
 <!-- ===================== PROFILE BADGES ===================== -->
 <img src="https://komarev.com/ghpvc/?username=Sumit-Patel08&label=Profile%20Views&color=1E90FF&style=for-the-badge" alt="Profile views" />
@@ -314,12 +317,12 @@ class SumitPatel:
 <br/><br/>
 
 <!-- Stats — using local assets for reliable display -->
-<img height="180em" src="./assets/stats.svg?v=1" alt="stats" />
-<img height="180em" src="./assets/top-langs.svg?v=1" alt="top langs" />
+<img height="180em" src="./assets/stats.svg?v=2" alt="stats" />
+<img height="180em" src="./assets/top-langs.svg?v=2" alt="top langs" />
 
 <br/><br/>
 
-<img height="180em" src="./assets/streak.svg?v=1" alt="streak" />
+<img height="180em" src="./assets/streak.svg?v=2" alt="streak" />
 
 </div>
 
@@ -343,6 +346,6 @@ class SumitPatel:
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E90FF,50:2C5364,100:0F2027&height=140&section=footer&text=Thanks%20for%20visiting!&fontSize=24&fontColor=ffffff&animation=fadeIn&fontAlignY=70" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:1f6feb,100:0d1117&height=140&section=footer&text=Thanks%20for%20visiting!&fontSize=24&fontColor=ffffff&animation=fadeIn&fontAlignY=70" width="100%"/>
 
 </div>
