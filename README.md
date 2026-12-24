@@ -73,6 +73,7 @@ class SumitPatel:
         self.current_focus = [
             "Full-stack web apps with React & Node.js",
             "Generative AI & intelligent agent systems",
+            "Fine-tuning custom local models to replace hosted APIs",
             "Scalable backends with PostgreSQL & REST APIs",
             "Data structures, algorithms & system design",
         ]
@@ -91,6 +92,10 @@ class SumitPatel:
   <tr>
     <td width="55px" align="center">🔭</td>
     <td>Currently building <b>full-stack web applications</b> — from blockchain explorers and voice-first agriculture platforms to AI-powered environmental monitoring systems.</td>
+  </tr>
+  <tr>
+    <td align="center">🧠</td>
+    <td>Experienced in <b>training &amp; fine-tuning custom models</b> for specific tasks — replacing external APIs (like Gemini) with dedicated models that <b>run locally</b>.</td>
   </tr>
   <tr>
     <td align="center">🌱</td>
@@ -143,17 +148,18 @@ class SumitPatel:
 ![Generative AI](https://img.shields.io/badge/Generative_AI-FF6F61?style=for-the-badge&logo=openai&logoColor=white)
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![Python](https://img.shields.io/badge/Python_AI-3670A0?style=for-the-badge&logo=python&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
 
 ### 🗄️ Databases & Cloud
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=0B1220)
 
 ### 🛠️ Tools
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 </div>
@@ -247,15 +253,17 @@ class SumitPatel:
     </td>
     <td width="4%"></td>
     <td width="46%" valign="top">
-      <h3>🐄 Hackovate — Dairy Dashboard</h3>
-      <b>AI/ML • Sensor Data • Hackathon</b>
-      <p>Hackathon project building an <b>ML-powered dairy dashboard</b> for monitoring cattle health and milk yield using sensor data and predictive analytics.</p>
-      <p>🎯 Built at <b>Hackovate</b> — pushing data-driven agriculture solutions.</p>
+      <h3>🏎️ LocalWheel — 3D Driving Simulator</h3>
+      <b>3D WebGL • Gyroscope • WebSockets • TypeScript</b>
+      <p>Turns any smartphone into an ultra-low-latency <b>wireless steering wheel &amp; 5-speed sequential paddle-shifter cockpit</b> for a <b>Three.js 3D alpine driving simulator</b> — featuring gimbal-lock-free gravity-vector sensor DSP, <b>60Hz volatile Socket.IO WSS telemetry</b> with 1s failsafe braking, a lofted BMW M5 Competition model, and dual offline LAN HTTPS / Render cloud modes.</p>
+      <p>🎮 <a href="https://localwheel-3d-driving.onrender.com">Play Live</a> · <a href="https://github.com/Sumit-Patel08/Gyro-Game">Source</a></p>
+      <p>⏱️ <i>Render free tier — initial wake-up may take ~30–50s</i></p>
       <p>
-        <img src="https://img.shields.io/badge/Machine_Learning-F7931E?style=flat-square&logo=scikit-learn&logoColor=white">
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
-        <img src="https://img.shields.io/badge/Sensor_Data-2E8B57?style=flat-square&logo=arduino&logoColor=white">
-        <img src="https://img.shields.io/badge/Dashboard-4285F4?style=flat-square&logo=googlecharts&logoColor=white">
+        <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white">
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white">
+        <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white">
+        <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=0B1220">
       </p>
     </td>
     <td width="2%"></td>
@@ -282,11 +290,7 @@ class SumitPatel:
 | 🤖 **AgentArena** | Deployed a generative AI agent platform for real-world experimentation |
 | 🏅 **Hackovate Participant** | Competed with an ML-driven dairy health & yield dashboard |
 
-    </td>
-    <td width="40%" align="center" valign="middle">
-      <img src="./assets/trophies.jpg" width="330" alt="GitHub trophies"/>
-    </td>
-  </tr>
+
 </table>
 
 <div align="center">
@@ -308,21 +312,18 @@ class SumitPatel:
 </div>
 
 <!-- ===================== GITHUB STATS ===================== -->
-## <img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="28"> &nbsp;GitHub Analytics
+
+## <img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="28" alt="analytics" /> &nbsp;GitHub Analytics
 
 <div align="center">
 
-<img src="https://user-images.githubusercontent.com/74038190/221352987-68da234d-4d62-4e9d-9d7f-098dc657c2dc.gif" width="240" alt="3d cool statistics"/>
-
-<br/><br/>
-
 <!-- Stats — using local assets for reliable display -->
-<img height="180em" src="./assets/stats.svg?v=2" alt="stats" />
-<img height="180em" src="./assets/top-langs.svg?v=2" alt="top langs" />
+<img height="180" src="assets/stats.svg" alt="stats" />
+<img height="180" src="assets/top-langs.svg" alt="top langs" />
 
 <br/><br/>
 
-<img height="180em" src="./assets/streak.svg?v=2" alt="streak" />
+<img height="180" src="assets/streak.svg" alt="streak" />
 
 </div>
 
